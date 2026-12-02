@@ -23,7 +23,7 @@ block), `version` (the pinned `oloproof` release), `python-version` and `github-
 nothing.
 
 The exit code is the gate's: 0 to merge, 1 for FAIL, 3 when the evidence cannot decide yet, 4 for
-manual review, 5 when no case produced an output, 2 for a configuration error.
+manual review, 5 when no case produced an output or the run did not complete, 6 when the policy requires people to approve, 2 for a configuration error.
 
 This repository is published from the Oloproof project, where `action.yml` is generated; changes
 are made there. Apache-2.0.
